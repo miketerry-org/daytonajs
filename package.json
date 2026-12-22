@@ -1,8 +1,8 @@
 {
 	"type": "commonjs",
 	"name": "daytonajs",
-	"version": "2.0.9",
-	"description": "A MVC web framework",
+	"version": "2.0.10",
+	"description": "Express MVC web framework",
 	"main": "index.js",
 	"directories": {
 		"lib": "lib"
