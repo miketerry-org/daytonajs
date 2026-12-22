@@ -1,0 +1,9 @@
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node index.js`[39m
+info configRoot:: config
+info Load config file: .env
+info Load config file: config/common.env
+[32m[nodemon] clean exit - waiting for changes before restart[39m
