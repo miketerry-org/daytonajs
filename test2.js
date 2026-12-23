@@ -8,7 +8,10 @@ function createRoutes(app) {
   app.get("/", homeRoute);
 }
 
-function createExpressApp(dbConnection = undefined, createRoutes = undefined) {
+async function createExpressApp(
+  dbConnection = undefined,
+  createRoutes = undefined
+) {
   const app = express();
   console.log("c1");
 
@@ -21,13 +24,13 @@ function createExpressApp(dbConnection = undefined, createRoutes = undefined) {
   return app;
 }
 
-function createWebApp(dbConnection = null, createRoutes = null) {
-  const app = createExpressApp(dbConnection, createRoutes);
+async function createWebApp(dbConnection = null, createRoutes = null) {
+  const app = await createExpressApp(dbConnection, createRoutes);
   return app;
 }
 
-function runWebApp(createRoutes) {
-  const app = createWebApp(null, createRoutes);
+async function runWebApp(createRoutes) {
+  const app = await createWebApp(null, createRoutes);
   app.listen(3000, () => {
     console.log("server is listening");
   });
