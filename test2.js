@@ -10,14 +10,27 @@ function createRoutes(app) {
 
 function createExpressApp(dbConnection = undefined, createRoutes = undefined) {
   const app = express();
+  console.log("c1");
+
+  console.log("c9");
+
   if (typeof createRoutes === "function") {
     createRoutes(app);
   }
+
   return app;
 }
 
-const app = createExpressApp(null, createRoutes);
+function createWebApp(dbConnection = null, createRoutes = null) {
+  const app = createExpressApp(dbConnection, createRoutes);
+  return app;
+}
 
-app.listen(3000, () => {
-  console.log("working");
-});
+function runWebApp(createRoutes) {
+  const app = createWebApp(null, createRoutes);
+  app.listen(3000, () => {
+    console.log("server is listening");
+  });
+}
+
+runWebApp(createRoutes);
