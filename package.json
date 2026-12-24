@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "NODE_ENV=dev nodemon index.js",
-    "rebuild": "NODE_ENV=dev node rebuild.js"
+    "test": "NODE_ENV=dev node test.js"
   },
   "keywords": [],
   "dependencies": {

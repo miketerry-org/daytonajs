@@ -2,22 +2,21 @@
 
 "use strict";
 
-const { config } = require("./lib/config");
+const { config, cfgString, cfgNumber, cfgBoolean } = require("./lib/config");
 const { logger, Logger } = require("./lib/logger");
-const { runWebApp } = require("./lib/runWebApp");
 const { createDBConnection } = require("./lib/createDBConnection");
-const { createExpressApp } = require("./lib/createExpressApp");
-const { createWebApp } = require("./lib/createWebApp");
-const { envBoolean, envNumber, envString } = require("./lib/utils");
+const { createApp } = require("./lib/createApp");
+const runApp = require("./lib/runApp");
+const { main } = require("./lib/main");
 
 module.exports = {
   logger,
   config,
-  runWebApp,
+  main,
+  runApp,
   createDBConnection,
-  createWebApp,
-  createExpressApp,
-  envBoolean,
-  envNumber,
-  envString,
+  createApp,
+  cfgBoolean,
+  cfgNumber,
+  cfgString,
 };
