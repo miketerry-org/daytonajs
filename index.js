@@ -8,6 +8,8 @@ const { createDBConnection } = require("./lib/createDBConnection");
 const { createApp } = require("./lib/createApp");
 const runApp = require("./lib/runApp");
 const { main } = require("./lib/main");
+const { render } = require("./lib/render.js");
+const express = require("express");
 
 module.exports = {
   logger,
@@ -19,4 +21,6 @@ module.exports = {
   cfgBoolean,
   cfgNumber,
   cfgString,
+  Router: express.Router,
+  render,
 };
