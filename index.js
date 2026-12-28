@@ -9,6 +9,7 @@ const { createApp } = require("./lib/createApp");
 const runApp = require("./lib/runApp");
 const { main } = require("./lib/main");
 const { render } = require("./lib/render.js");
+const { TenantModel } = require("./lib/model-tenant");
 const express = require("express");
 
 module.exports = {
@@ -23,4 +24,5 @@ module.exports = {
   cfgString,
   Router: express.Router,
   render,
+  TenantModel,
 };
