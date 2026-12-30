@@ -2,7 +2,8 @@
 
 "use strict";
 
-const { config, cfgString, cfgNumber, cfgBoolean } = require("./lib/config");
+const { config } = require("./lib/config");
+const {cfgString, cfgNumber, cfgBoolean} = require("./lib/cfgValues")
 const { logger, Logger } = require("./lib/logger");
 const { createDBConnection } = require("./lib/createDBConnection");
 const { createApp } = require("./lib/createApp");
